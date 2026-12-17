@@ -1,0 +1,5 @@
+Application Opened
+Waited for 3 seconds
+Login completed
+Waited for 3 seconds
+Logout completed

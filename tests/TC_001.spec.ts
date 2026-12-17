@@ -11,6 +11,7 @@ test('@Smoke_TC001 - Login and Logout', async ({ page }) => {
     await obj.login();
     await obj.waitStmt();
     await obj.logout();
+    console.log("Execution Completed");
 });
     
 
